@@ -1,0 +1,9 @@
+﻿<Application x:Class="BlackHole_WPF2.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="clr-namespace:BlackHole_WPF2"
+             >
+    <Application.Resources>
+         
+    </Application.Resources>
+</Application>
